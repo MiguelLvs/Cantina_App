@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "139655141999",
+    "project_id": "cantina-escolar-d19df",
+    "storage_bucket": "cantina-escolar-d19df.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:139655141999:android:90d9015fc9e83c62174b9a",
+        "android_client_info": {
+          "package_name": "com.example.atendente_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvSMC9nVhW-MmgcBxX5UHSoO1xWk2d8ao"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:139655141999:android:def2029b6d773ca7174b9a",
+        "android_client_info": {
+          "package_name": "com.example.mobile_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvSMC9nVhW-MmgcBxX5UHSoO1xWk2d8ao"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:139655141999:android:7cfabf06a899961a174b9a",
+        "android_client_info": {
+          "package_name": "com.suaescola.cantina_aluno"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvSMC9nVhW-MmgcBxX5UHSoO1xWk2d8ao"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
